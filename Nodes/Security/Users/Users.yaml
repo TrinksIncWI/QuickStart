@@ -1,0 +1,54 @@
+Name: Users
+Id: g=8cdfe95c558e909385d4fe7ddc9a2655
+Type: UsersCategoryFolder
+Children:
+- Name: User1
+  Id: g=6bf93352330fac6835dc7c3e17abeb6a
+  Type: UserType
+  Children:
+  - Name: LocaleId
+    Id: g=73bc4d514dfe19f04718e060a6afec1e
+    Type: BaseVariableType
+    DataType: LocaleId
+    ReferenceType: HasProperty
+    Value: "en-US"
+  - Name: Language
+    Id: g=e9e0278c694ae88c61eb34e690ed3a7b
+    Type: BaseVariableType
+    DataType: LocaleId
+    ReferenceType: HasProperty
+    Value: "en-US"
+  - Name: MeasurementSystem
+    Id: g=1d82f87defe59d667d14da0034a6fc09
+    Type: BaseVariableType
+    DataType: MeasurementSystem
+    ReferenceType: HasProperty
+    Value: 2
+  - Class: Reference
+    Type: HasGroup
+    Target: g=243dbcbf7f6f24e151196f56540b37bd
+- Name: User2
+  Id: g=e781187210634dc81b7d20e96c42b872
+  Type: UserType
+  Children:
+  - Name: LocaleId
+    Id: g=21194548f607ec9803f554537b1b1d61
+    Type: BaseVariableType
+    DataType: LocaleId
+    ReferenceType: HasProperty
+    Value: "de-DE"
+  - Name: Language
+    Id: g=501f815361d028954bbf0d32599e7c71
+    Type: BaseVariableType
+    DataType: LocaleId
+    ReferenceType: HasProperty
+    Value: "de-DE"
+  - Name: MeasurementSystem
+    Id: g=957898d919c86a9eff3c3e23f9f484dd
+    Type: BaseVariableType
+    DataType: MeasurementSystem
+    ReferenceType: HasProperty
+    Value: 1
+  - Class: Reference
+    Type: HasGroup
+    Target: g=91925a42bc3c27442d58c39a45609614
